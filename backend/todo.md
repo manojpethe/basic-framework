@@ -2,7 +2,7 @@
 
 30 December 2026
 
-[ ] add jwt package
+[X] add jwt package
 [ ] route protection
 [ ] add user route
 [ ] add todo route
